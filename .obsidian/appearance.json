@@ -3,7 +3,7 @@
   "nativeMenus": false,
   "cssTheme": "",
   "baseFontSizeAction": true,
-  "baseFontSize": 20,
+  "baseFontSize": 15,
   "enabledCssSnippets": [
     "line-spacing",
     "outline-style"

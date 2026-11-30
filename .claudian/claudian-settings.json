@@ -136,7 +136,7 @@
       "cliPath": "",
       "cliPathsByHost": {},
       "enabled": false,
-      "environmentHash": "runtime-input:v1:65be9fd755fceb24e0d4a97b388b455fc79245d593888ed6c3a02adef11d106a",
+      "environmentHash": "runtime-input:v1:c89cf1d5f8f67bb358663c59aea29011b153916337b1ca84fad8ae40a3fa1076",
       "environmentVariables": "OPENCODE_ENABLE_EXA=1",
       "modelAliases": {},
       "preferredThinkingByModel": {},
@@ -176,7 +176,7 @@
       "cliPath": "",
       "cliPathsByHost": {},
       "enabled": true,
-      "environmentHash": "",
+      "environmentHash": "runtime-input:v1:53965a5d5461a45c6b73f390fb2d15c977787ce901c503d5be22692dbea9bfa9",
       "environmentVariables": "",
       "installationMethodsByHost": {},
       "modelAliases": {},
@@ -216,7 +216,8 @@
   "savedProviderServiceTier": {},
   "savedProviderPermissionMode": {
     "claude": "manual",
-    "opencode": "normal"
+    "opencode": "normal",
+    "antigravity": "normal"
   },
   "enableAutoScroll": true,
   "deferMathRenderingDuringStreaming": true,

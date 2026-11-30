@@ -3,7 +3,6 @@
 		{"id":"node-070","type":"group","x":0,"y":2160,"width":1800,"height":650,"label":"研究方向與關鍵結論（✅=已納入生產預設，⛔=負面結論及時止損）"},
 		{"id":"node-080","type":"group","x":0,"y":1450,"width":1800,"height":650,"label":"系統級安全護欄（防崩潰 / 防不可行，✅=已納入生產預設）"},
 		{"id":"node-002","type":"group","x":0,"y":-240,"width":520,"height":780,"label":"階段 0：初始化來源（優先序退回：Dirichlet → ML → Random）"},
-		{"id":"3511a8c1ce348a7d","x":1035,"y":229,"width":250,"height":60,"type":"text","text":""},
 		{"id":"node-001","type":"text","text":"# Electro Pipeline v22 全管線架構圖\n**SOTA 生產架構** | 100/100 Feasible | 中性總分: **1.2230** (確定性品質指標)\n• 核心哲學：多候選生成 (Portfolio) + 確定性修復 + 安全護欄防崩潰\n• 完整文字說明請參照同目錄 `Electronic_Pipeline.md`","x":0,"y":-480,"width":1160,"height":190,"color":"6"},
 		{"id":"node-040","type":"text","text":"## Proxy Cost 逐案快速排名\n$$\\text{Proxy} = \\exp(2 \\cdot V_{\\text{rel}}) \\cdot \\left(\\frac{\\text{HPWL}}{H_a} + \\frac{\\text{Area}}{A_a}\\right)$$\n• **池無關錨點設計** (`ha`, `aa`)：基準與候選池規模無關，杜絕相對排名擾動\n• 從多種子與多路徑中快速篩選最具競爭力解","x":0,"y":600,"width":520,"height":270,"color":"3"},
 		{"id":"node-050","type":"text","text":"## Portfolio 最終決策與輸出\n• **多候選綜合競爭**：集結 Slicing、Push、MIB-Both、Place-Compact、LP 候選\n• 套用官方正式指標 $\\text{Cost} = Q \\times P \\times R$\n• 100% 產出無重疊、滿足所有硬約束之最佳可行解 (`.sol`)","x":0,"y":910,"width":520,"height":250,"color":"6"},
